@@ -1,7 +1,12 @@
-The repo is set up so it should automatically build with the correct toolchain and target (`i686-pc-windows-gnu`).<br>
-Feel free to try building on other combinations but idk if it will work.
+https://www.rust-lang.org/tools/install
 
-Steps to build the mod+injector from source:
+The repo is set up so it should automatically build with the correct toolchain and target (`i686-pc-windows-gnu`).<br>
+You might have to install them first:
+```
+rustup target add i686-pc-windows-gnu
+rustup toolchain install stable-i686-pc-windows-gnu
+```
+Feel free to try building on other combinations but idk if it'll work.
 
 Clone the repo:
 ```
