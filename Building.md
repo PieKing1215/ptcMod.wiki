@@ -4,7 +4,7 @@ The repo is set up so it should automatically build with the correct toolchain a
 You might have to install them first:
 ```
 rustup target add i686-pc-windows-gnu
-rustup toolchain install stable-i686-pc-windows-gnu
+rustup toolchain install nightly-i686-pc-windows-gnu
 ```
 Feel free to try building on other combinations but idk if it'll work.<br>
 Nightly is required due to needing to use the "thiscall" calling convention.<br>
